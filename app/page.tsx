@@ -890,6 +890,28 @@ export default function Home() {
               })}
             </div>
 
+            {/* MEDICAL CATEGORY · CUSTOM QUOTE */}
+            <Reveal>
+              <div className="creator-card rounded-[1.5rem] p-6 md:p-8 flex flex-col md:flex-row md:items-center gap-5 mb-8 border-[#E8C98A]/25">
+                <div className="flex-1">
+                  <div className="text-[14.5px] font-bold text-[#F5D98B] mb-1.5">
+                    {t.medicalTitle}
+                  </div>
+                  <p className="text-[13.5px] text-[#C6B9A6] leading-relaxed">
+                    {t.medicalBody}
+                  </p>
+                </div>
+                <a
+                  href={waLink(t.medicalMsg)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="shrink-0 text-center rounded-full py-3 px-6 text-[14px] font-bold border border-[#E8C98A]/40 hover:bg-[#E8C98A]/12 text-[#F5D98B] transition-all"
+                >
+                  {t.medicalBtn}
+                </a>
+              </div>
+            </Reveal>
+
             <Reveal>
               <p className="text-center text-[13.5px] font-medium text-[#E8C98A] mb-6 leading-relaxed">
                 {t.payNote}
