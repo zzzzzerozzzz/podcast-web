@@ -89,7 +89,7 @@ export const SITE_DATA = {
     marqueeItems: [
       "大灣區週末探店",
       "28日 879萬真實瀏覽",
-      "40,980+ 公開矩陣粉絲",
+      "43,480+ 公開矩陣粉絲",
       "12,000人 港人私域群組",
       "單條最高 29萬+ 自然曝光",
       "粵語原聲配音 · 港式地道語境",
@@ -97,7 +97,7 @@ export const SITE_DATA = {
       "初稿 100% 商家預審",
     ],
     stats: [
-      { value: 40980, suffix: "+", label: "公開矩陣總粉絲", sub: "3 大 FB 專頁 32,500 ＋ 2 個 IG 8,480" },
+      { value: 43480, suffix: "+", label: "公開矩陣總粉絲", sub: "3 大 FB 專頁 35,000 ＋ 2 個 IG 8,480" },
       { value: 879, suffix: "萬", label: "28 日總瀏覽量", sub: "兩大主力專頁 Meta 官方實測" },
       { value: 29, suffix: "萬+", label: "單條爆款自然曝光", sub: "演算法自然破圈，超越粉絲數" },
       { value: 12000, suffix: "", label: "私域北上交流群", sub: "高活躍港人週末消費決策社群" },
@@ -149,7 +149,7 @@ export const SITE_DATA = {
     dashes: [
       {
         name: "大灣區北上攻略情報站",
-        fans: "14,000 追蹤",
+        fans: "15,000 追蹤",
         badge: "核心主力頁",
         growthPct: 88,
         nums: [
@@ -160,7 +160,7 @@ export const SITE_DATA = {
       },
       {
         name: "深圳美食住宿｜港人北上攻略",
-        fans: "8,500 追蹤",
+        fans: "10,000 追蹤",
         badge: "爆發增長頁",
         growthPct: 96,
         nums: [
@@ -240,8 +240,8 @@ export const SITE_DATA = {
     lineup: [
       {
         name: "大灣區北上攻略情報站",
-        fans: "14,000",
-        fansNum: 14000,
+        fans: "15,000",
+        fansNum: 15000,
         tier: "主力",
         platform: "Facebook 專頁",
         note: "大灣區美食旅遊攻略與爆款短片核心主力頁（28 日 465 萬瀏覽）",
@@ -249,8 +249,8 @@ export const SITE_DATA = {
       },
       {
         name: "深圳美食住宿｜港人北上攻略",
-        fans: "8,500",
-        fansNum: 8500,
+        fans: "10,000",
+        fansNum: 10000,
         tier: "主力",
         platform: "Facebook 專頁",
         note: "專注深圳探店與住宿酒店，28 日追蹤增長 +708% 爆發中",
@@ -482,7 +482,7 @@ export const SITE_DATA = {
     marqueeItems: [
       "大湾区周末探店",
       "28日 879万真实浏览",
-      "40,980+ 公开矩阵粉丝",
+      "43,480+ 公开矩阵粉丝",
       "12,000人 港人私域群组",
       "单条最高 29万+ 自然曝光",
       "粤语原声配音 · 港式地道语境",
@@ -490,7 +490,7 @@ export const SITE_DATA = {
       "初稿 100% 商家预审",
     ],
     stats: [
-      { value: 40980, suffix: "+", label: "公开矩阵总粉丝", sub: "3 大 FB 专页 32,500 ＋ 2 个 IG 8,480" },
+      { value: 43480, suffix: "+", label: "公开矩阵总粉丝", sub: "3 大 FB 专页 35,000 ＋ 2 个 IG 8,480" },
       { value: 879, suffix: "万", label: "28 日总浏览量", sub: "两大主力专页 Meta 官方实测" },
       { value: 29, suffix: "万+", label: "单条爆款自然曝光", sub: "算法自然破圈，超越粉丝数" },
       { value: 12000, suffix: "", label: "私域北上交流群", sub: "高活跃港人周末消费决策社群" },
@@ -542,7 +542,7 @@ export const SITE_DATA = {
     dashes: [
       {
         name: "大湾区北上攻略情报站",
-        fans: "14,000 追踪",
+        fans: "15,000 追踪",
         badge: "核心主力页",
         growthPct: 88,
         nums: [
@@ -553,7 +553,7 @@ export const SITE_DATA = {
       },
       {
         name: "深圳美食住宿｜港人北上攻略",
-        fans: "8,500 追踪",
+        fans: "10,000 追踪",
         badge: "爆发增长页",
         growthPct: 96,
         nums: [
@@ -633,8 +633,8 @@ export const SITE_DATA = {
     lineup: [
       {
         name: "大湾区北上攻略情报站",
-        fans: "14,000",
-        fansNum: 14000,
+        fans: "15,000",
+        fansNum: 15000,
         tier: "主力",
         platform: "Facebook 专页",
         note: "大湾区美食旅游攻略与爆款短片核心主力页（28 日 465 万浏览）",
@@ -642,8 +642,8 @@ export const SITE_DATA = {
       },
       {
         name: "深圳美食住宿｜港人北上攻略",
-        fans: "8,500",
-        fansNum: 8500,
+        fans: "10,000",
+        fansNum: 10000,
         tier: "主力",
         platform: "Facebook 专页",
         note: "专注深圳探店与住宿酒店，28 日追踪增长 +708% 爆发中",
